@@ -6,7 +6,7 @@ hasCJKLanguage = true
 languageCode = "en"
 rssLimit = 10
 theme = "hugo-texify3"
-title = "TeXify3"
+title = "sszzkk1"
 
 [pagination]
 pagerSize = 5
@@ -20,14 +20,14 @@ unsafe = true
 
 [params]
 title="sszzkk1"
-author = "pabudev"
+author = "Pablo Andrade"
 description = "Um blog para eu falar coisas um pouco mais íntimas."
 footnote = """
-Powered by  <a class=link href=https://youtu.be/dQw4w9WgXcQ?si=di7_ZpMfa8s0sXtl target=_blank rel=noopener>sszzkk1</a>
+- <a class=link href=https://buymeacoffee.com/pablodeas2 target=_blank rel=noopener>sszzkk1</a> -
 """
 customCSS = []
 customJS = []
-dateFormat = "5 March 2026"
+dateFormat = "02/01/2006"
 emphasisWithDots = true
 toc = true
 rootFontSize = "100%"
@@ -61,11 +61,11 @@ numberedSubtitles = true
   """
 
   [params.sharingbuttons]
-  facebook = true
-  twitter = true
-  email = true
-  linkedin = true
-  reddit = true
-  whatsapp = true
-  hackernews = true
-  telegram = true
+  facebook = false
+  twitter = false
+  email = false
+  linkedin = false
+  reddit = false
+  whatsapp = false
+  hackernews = false
+  telegram = false
