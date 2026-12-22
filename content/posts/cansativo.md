@@ -36,15 +36,13 @@ Todavia, tudo bem.
 
 Senão, a dor da queda seria maior.
 
-O que eu gostaria que fosse diferente, era que fôssemos mais sinceros e literais.
+Gostaria que, de diferente, fôssemos mais sinceros e literais.
 
 "Encontrei uma pessoa que tenho mais compatibilidade, por isso, vou cortar contato. Passar bem!".
 
 Seria tão melhor.
 
-Mas temos necessidade em complicar.
-
-Pessoas são muito diferentes, específicas.
+Mas pessoas são muito diferentes, específicas.
 
 Dito isso, vida que segue.
 
